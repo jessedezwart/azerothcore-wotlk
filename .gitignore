@@ -11,6 +11,9 @@
 !/modules/CMakeLists.txt
 !/modules/*.h
 !/modules/*.cmake
+# Share this custom module with friends (un-ignore it so it gets committed).
+# The line above ignores everything in modules/; this re-includes our module.
+!/modules/mod-autobalance
 /build*/
 /var/*
 !/var/build/.gitkeep
